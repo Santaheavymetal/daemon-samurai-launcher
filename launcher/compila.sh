@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Daemon Samurai Launcher · Copyright © 2026 Bjørn (Santa Apps)
+# SPDX-License-Identifier: GPL-3.0-only
 # Compila il launcher senza Gradle: aapt2 -> javac -> d8 -> apk firmato (build/daemon-samurai-launcher.apk)
 # Uso: compila.sh [installa]
 set -euo pipefail

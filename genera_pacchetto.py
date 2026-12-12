@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Daemon Samurai Launcher · Copyright © 2026 Bjørn (Santa Apps)
+# SPDX-License-Identifier: GPL-3.0-only
 """Pacchetto icone Android "Daemon Samurai" (stile A, come il PC).
 
 Crea in ./build/pacchetto i sorgenti del pacchetto (manifest, appfilter, PNG);

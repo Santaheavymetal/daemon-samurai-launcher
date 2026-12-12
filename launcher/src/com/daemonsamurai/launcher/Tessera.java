@@ -1,3 +1,5 @@
+// Daemon Samurai Launcher · Copyright © 2026 Bjørn (Santa Apps)
+// SPDX-License-Identifier: GPL-3.0-only
 package com.daemonsamurai.launcher;
 
 import android.app.PendingIntent;

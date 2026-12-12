@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Daemon Samurai Launcher · Copyright © 2026 Bjørn (Santa Apps)
+# SPDX-License-Identifier: GPL-3.0-only
 """Icone telefono Daemon Samurai: due stili a confronto.
 
 Stile A "pc"   : come Daemon-Icons (anello + disco azzurro, simbolo traforato).

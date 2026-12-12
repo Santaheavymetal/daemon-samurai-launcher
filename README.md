@@ -104,6 +104,16 @@ Keep your `chiave-firma.jks` safe and never publish it.
 
 ## Credits and license
 
-Code: [GPL-3.0](LICENSE). Symbols: [Tabler Icons](https://tabler.io/icons), MIT. Font: [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch), SIL Open Font License.
+Copyright © 2026 Bjørn · Santa Apps. Code: [GPL-3.0](LICENSE).
+
+- You can use the launcher freely, no credit needed.
+- If you distribute copies or modified versions, keep the copyright notice, state your changes and publish the source under the same license.
+- For a modified version, please use a different name and icon so it isn't confused with this one.
+
+Work by others included in this project:
+
+- Symbols: [Tabler Icons](https://tabler.io/icons), MIT.
+- Ring style and Brave icon: Daemon-Icons, based on Simply Circles by [Jorge Cabrera (ju1464)](https://github.com/ju1464) and [Brokoli-mate](https://github.com/brokoli-mate), GPL-3.0.
+- Font: [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch), SIL Open Font License. The 侍 kanji is drawn with Yuji Boku, SIL Open Font License.
 
 App names and logos belong to their owners. This project is not affiliated with them.

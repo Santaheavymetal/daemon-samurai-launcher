@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
+# Daemon Samurai Launcher · Copyright © 2026 Bjørn (Santa Apps)
+# SPDX-License-Identifier: GPL-3.0-only
 """Disegna le immagini dei README (docs/img) con le misure e i colori del launcher.
 App, agenda e meteo sono inventati. Serve build/pacchetto (genera_pacchetto.py), rsvg-convert e ffmpeg.
-Uso: vetrina.py [schermate] [temi] [acquario]"""
+Uso: vetrina.py [schermate] [temi] [acquario] [social]"""
 import base64, math, os, random, shutil, subprocess, sys, tempfile
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -287,8 +289,21 @@ def acquario():
         shutil.rmtree(d)
 
 
+def social():
+    """Immagine 1280x640 che appare quando si condivide il link."""
+    c = Colori('Samurai')
+    a = Acquario(1280, 640, 2.3, c, 5, 5, (.03, .08, .9, .96, .83), 60)
+    for _ in range(300): a.avanza(1 / 20)
+    for f, (x, y, v) in zip(a.pesci, ((330, 130, 1), (215, 440, 1), (1010, 150, -1), (1075, 440, -1), (800, 545, 1))): f.update(x=x, y=y, gir=v)   # lontane dal testo
+    m = lambda y, s_, d, col, sp, extra='': testo(640 + sp / 2, y, s_, d, col, sp, 600, 'middle', extra)
+    return foglio(c, a.svg() + f"<text x='640' y='225' font-family='Yuji Boku' font-size='170' fill='{c.ro}' text-anchor='middle' filter='url(#alone)'>侍</text>"
+                  + m(335, 'DAEMON SAMURAI', 80, c.az, 8, "filter='url(#alone)'") + f"<path d='M490,368 H790' stroke='{c.gi}' stroke-width='5'/>"
+                  + m(425, 'ANDROID LAUNCHER', 36, '#F0F0F2', 12) + m(472, 'FREE · OPEN SOURCE', 26, '#B8BCC6', 7)
+                  ).replace(f"width='{W}' height='{H}' viewBox='0 0 {W} {H}'", "width='1280' height='640' viewBox='0 0 1280 640'").replace(f"<rect width='{W}' height='{H}'", "<rect width='1280' height='640'")
+
+
 if __name__ == '__main__':
-    cosa = sys.argv[1:] or ['schermate', 'temi', 'acquario']
+    cosa = sys.argv[1:] or ['schermate', 'temi', 'acquario', 'social']
     os.makedirs(OUT, exist_ok=True)
     if 'schermate' in cosa:
         for l in T:
@@ -299,3 +314,4 @@ if __name__ == '__main__':
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y'] + sum((['-i', f'{d}/{i}.png'] for i in range(6)), []) + ['-filter_complex', ''.join(f'[{i}]pad=iw+16:ih+16:8:8:0x16161C[v{i}];' for i in range(6)) + ''.join(f'[v{i}]' for i in range(6)) + 'hstack=6', f'{OUT}/themes.png'], check=True)
         shutil.rmtree(d)
     if 'acquario' in cosa: acquario()
+    if 'social' in cosa: png(social(), f'{OUT}/social.png', 1280)

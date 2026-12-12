@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Daemon Samurai Launcher · Copyright © 2026 Bjørn (Santa Apps)
+# SPDX-License-Identifier: GPL-3.0-only
 # Compila build/pacchetto in un APK firmato: build/daemon-samurai-icone.apk
 set -euo pipefail
 QUI="$(cd "$(dirname "$0")" && pwd)"

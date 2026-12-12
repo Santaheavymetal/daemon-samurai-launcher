@@ -1,3 +1,5 @@
+# Daemon Samurai Launcher · Copyright © 2026 Bjørn (Santa Apps)
+# SPDX-License-Identifier: GPL-3.0-only
 # Pacchetto Android -> simbolo Tabler (si preferisce la versione "filled" se esiste).
 # Le app non in elenco ricevono l'iniziale del nome (vedi genera_pacchetto.py).
 # I commenti "# sezione" diventano le categorie del cassetto (launcher/prepara.py).

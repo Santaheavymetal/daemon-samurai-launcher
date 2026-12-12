@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Daemon Samurai Launcher · Copyright © 2026 Bjørn (Santa Apps)
+# SPDX-License-Identifier: GPL-3.0-only
 """Prepara le risorse del launcher: PNG (侍, meteo, player), font, gruppi delle app."""
 import os, re, shutil, subprocess, sys
 

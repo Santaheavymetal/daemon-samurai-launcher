@@ -104,6 +104,16 @@ Conserva bene `chiave-firma.jks` e non pubblicarla mai.
 
 ## Crediti e licenza
 
-Codice: [GPL-3.0](LICENSE). Simboli: [Tabler Icons](https://tabler.io/icons), MIT. Font: [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch), SIL Open Font License.
+Copyright © 2026 Bjørn · Santa Apps. Codice: [GPL-3.0](LICENSE).
+
+- Puoi usare il launcher liberamente, senza citarmi.
+- Se ne distribuisci copie o versioni modificate, mantieni il copyright, indica le modifiche e pubblica il codice con la stessa licenza.
+- Per una versione modificata usa per favore un altro nome e un'altra icona, così non si confonde con questa.
+
+Lavori di altri inclusi nel progetto:
+
+- Simboli: [Tabler Icons](https://tabler.io/icons), MIT.
+- Stile ad anello e icona di Brave: Daemon-Icons, basate su Simply Circles di [Jorge Cabrera (ju1464)](https://github.com/ju1464) e [Brokoli-mate](https://github.com/brokoli-mate), GPL-3.0.
+- Font: [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch), SIL Open Font License. Il kanji 侍 è disegnato con Yuji Boku, SIL Open Font License.
 
 Nomi e loghi delle app appartengono ai rispettivi proprietari. Questo progetto non è affiliato con loro.
