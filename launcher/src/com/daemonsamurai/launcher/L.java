@@ -16,6 +16,7 @@ public class L extends Application {
     static final String[] CODICI = {"", "it", "en"};
     static final String[] NOMI = {"Automatica", "Italiano", "English"};
     static final String PROGETTO = "https://github.com/Santaheavymetal/daemon-samurai-launcher";
+    static final String DONAZIONI = "https://ko-fi.com/santaheavymetal";
     private static final Map<String, String> TESTI = new HashMap<>();
     static String codice = "it";
     static Locale luogo = Locale.ITALY;

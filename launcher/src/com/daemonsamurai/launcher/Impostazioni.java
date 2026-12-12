@@ -130,7 +130,21 @@ public class Impostazioni {
         riga(c, L.t("Domande e idee"), "›", null, () -> {
             try { m.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(L.PROGETTO + "/discussions"))); } catch (Exception ignored) {}
         });
+        donazione(c);
         return (View) c.getParent();
+    }
+
+    /** Riquadro in fondo alle Impostazioni: nessun avviso, lo vede solo chi ci arriva. */
+    void donazione(LinearLayout c) {
+        LinearLayout q = m.pannello(L.t("SOSTIENI IL PROGETTO"));
+        TextView t = m.testo(L.t("Se ti piace il mio launcher, considera una donazione!"), 17, Main.TESTO, false);
+        t.setPadding(0, m.px(8), 0, m.px(14));
+        q.addView(t);
+        avvio.bottone(q, L.t("DONA SU KO-FI"), () -> {
+            try { m.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(L.DONAZIONI))); } catch (Exception ignored) {}
+        });
+        LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(-1, -2); l.topMargin = m.px(24);
+        c.addView(q, l);
     }
 
     View paginaLingua() {

@@ -292,3 +292,6 @@ Lingua = Language
 LINGUA = LANGUAGE
 Automatica = Automatic
 Domande e idee = Questions and ideas
+SOSTIENI IL PROGETTO = SUPPORT THE PROJECT
+Se ti piace il mio launcher, considera una donazione! = If you like my launcher, consider making a donation!
+DONA SU KO-FI = DONATE ON KO-FI
