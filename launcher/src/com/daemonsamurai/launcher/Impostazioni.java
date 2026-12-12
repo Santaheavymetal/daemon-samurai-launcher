@@ -98,6 +98,7 @@ public class Impostazioni {
 
     View principale() {
         LinearLayout c = pagina(null, L.t("IMPOSTAZIONI"), true);
+        donazione(c);
         sezione(c, "HOME");
         riga(c, L.t("Modifica blocchi"), "›", null, () -> { chiudi(); m.mostraModifica(true); });
         riga(c, L.t("Transizioni"), "›", null, () -> mostra(this::paginaTransizioni));
@@ -130,11 +131,10 @@ public class Impostazioni {
         riga(c, L.t("Domande e idee"), "›", null, () -> {
             try { m.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(L.PROGETTO + "/discussions"))); } catch (Exception ignored) {}
         });
-        donazione(c);
         return (View) c.getParent();
     }
 
-    /** Riquadro in fondo alle Impostazioni: nessun avviso, lo vede solo chi ci arriva. */
+    /** Riquadro in cima alle Impostazioni, mai un avviso a comparsa. */
     void donazione(LinearLayout c) {
         LinearLayout q = m.pannello(L.t("SOSTIENI IL PROGETTO"));
         TextView t = m.testo(L.t("Se ti piace il mio launcher, considera una donazione!"), 17, Main.TESTO, false);

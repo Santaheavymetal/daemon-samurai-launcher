@@ -185,13 +185,13 @@ T = {'it': dict(data='SABATO · 12 DIC', meteo='▲14° ▼8° · NUVOLOSO', nav
                 niente='Niente in riproduzione · tocca per apr…', schede=('SOCIAL', 'MEDIA', 'BANCHE', 'MISTO'), tutte='TUTTE LE APP', cerca='CERCA APP…',
                 cat=('MEDIA', 'SOCIAL', 'BANCHE', 'LAVORO', 'GIOCHI'), imp='IMPOSTAZIONI',
                 sez=(('HOME', ('Modifica blocchi', 'Transizioni', 'Doppio tocco')), ('SCHEDE', None), ('DOCK', ('App nel dock',)), ('ASPETTO', ('Colori', 'Icone')), ('ALTRO', ('Permessi', 'Backup', 'Guida', 'Lingua'))),
-                nuova='+ Nuova scheda', lingua='Italiano'),
+                nuova='+ Nuova scheda', dona=('SOSTIENI IL PROGETTO', 'Se ti piace il mio launcher, considera', 'una donazione!', 'DONA SU KO-FI'), lingua='Italiano'),
      'en': dict(data='SATURDAY · 12 DEC', meteo='▲14° ▼8° · CLOUDY', naviga='NAVIGATE', mappe='Maps', rapidi=('Camera', 'Calculator', 'Alarms'), agenda='AGENDA',
                 ev=(('SAT', '12', '18:30 – 20:30', 'Band rehearsal'), ('SUN', '13', '20:00 – 22:00', "Dinner at Yuki's"), ('TUE', '15', '10:00 – 12:00', 'Ukiyo-e exhibition')),
                 niente='Nothing playing · tap to open', schede=('SOCIAL', 'MEDIA', 'BANKING', 'MIXED'), tutte='ALL APPS', cerca='SEARCH APPS…',
                 cat=('MEDIA', 'SOCIAL', 'BANKING', 'WORK', 'GAMES'), imp='SETTINGS',
                 sez=(('HOME', ('Edit blocks', 'Transitions', 'Double tap')), ('TABS', None), ('DOCK', ('Dock apps',)), ('APPEARANCE', ('Colors', 'Icons')), ('MORE', ('Permissions', 'Backup', 'Guide', 'Language'))),
-                nuova='+ New tab', lingua='English')}
+                nuova='+ New tab', dona=('SUPPORT THE PROJECT', 'If you like my launcher, consider', 'making a donation!', 'DONATE ON KO-FI'), lingua='English')}
 
 
 def home(l, tema='Samurai', seme=11):
@@ -254,7 +254,9 @@ def impostazioni(l):
     c, t = Colori('Samurai'), T[l]
     fr = lambda y: f"<path d='M1018,{y - 22} l8,8 l-8,8' fill='none' stroke='{c.gi}' stroke-width='4'/>"
     o = [f"<path d='M78,78 L60,96 L78,114' fill='none' stroke='{c.az}' stroke-width='7'/>", testo(124, 118, t['imp'], 68, c.az, 9, 600), f"<text x='1024' y='132' font-family='Yuji Boku' font-size='112' fill='{c.ro}' text-anchor='end' filter='url(#alone)'>侍</text>"]
-    for (n, voci), y in zip(t['sez'], (254, 704, 1377, 1620, 1969)):
+    o += [pannello(c, 54, 225, 1026, 680, 32), testo(91, 282, t['dona'][0], 29, c.az, 7, 600), riga(c, 91, 994, 305), testo(91, 375, t['dona'][1], 45), testo(91, 433, t['dona'][2], 45),
+          f"<path d='M123,510 H994 V620 L962,652 H91 V542Z' fill='{c.az}'/>", testo(546, 596, t['dona'][3], 42, '#000', 8, 600, 'middle')]
+    for (n, voci), y in zip(t['sez'], (777, 1227, 1900, 2143, 2492)):
         o += [testo(56, y, n, 29, c.az, 7, 600), riga(c, 54, 1026, y + 27)]
         if voci is None:
             for i, s in enumerate(t['schede']): yy = y + 117 + i * 106; o += [f"<path d='M56,{yy - 24} h21 m-21,9 h21 m-21,9 h21' stroke='#B8BCC6' stroke-width='3'/>", testo(107, yy, s, 42), fr(yy)]
