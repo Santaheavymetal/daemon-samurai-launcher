@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="spegni_nome">Daemon: spegni lo schermo</string>
+  <string name="spegni_descrizione">Spegne lo schermo con il doppio tocco sulla home. Non legge lo schermo.</string>
+  <string name="tessera_nome">Spegni schermo</string>
+</resources>

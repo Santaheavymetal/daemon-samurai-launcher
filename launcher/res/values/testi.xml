@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="spegni_nome">Daemon: turn off the screen</string>
+  <string name="spegni_descrizione">Turns off the screen when you double tap the home screen. It does not read the screen.</string>
+  <string name="tessera_nome">Screen off</string>
+</resources>

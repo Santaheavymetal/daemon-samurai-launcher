@@ -1,0 +1,37 @@
+name: Segnala un problema / Report a bug
+description: Qualcosa non funziona / Something is not working
+labels: [bug]
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa succede? / What happens?
+    validations: {required: true}
+  - type: textarea
+    id: passi
+    attributes:
+      label: Come si ripete? / How can it be reproduced?
+      placeholder: "1. …\n2. …"
+    validations: {required: true}
+  - type: input
+    id: telefono
+    attributes:
+      label: Telefono / Phone
+      placeholder: Nothing Phone (3a)
+    validations: {required: true}
+  - type: input
+    id: android
+    attributes:
+      label: Versione di Android / Android version
+    validations: {required: true}
+  - type: input
+    id: versione
+    attributes:
+      label: Versione del launcher / Launcher version
+      placeholder: "0.8"
+    validations: {required: true}
+  - type: textarea
+    id: immagini
+    attributes:
+      label: Immagini / Screenshots
+      description: Copri i dati personali. / Hide any personal data.

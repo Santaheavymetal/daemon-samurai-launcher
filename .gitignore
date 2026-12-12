@@ -1,0 +1,19 @@
+*.jks
+*.keystore
+build/
+__pycache__/
+*.prima
+*.apk
+*.idsig
+
+# anteprime: gli screenshot contengono dati personali (agenda, chat)
+
+
+
+# dati personali: le mie app, pagine, dock, posizione (gli script li usano se ci sono)
+personale/
+launcher/assets/gruppi.txt
+launcher/assets/loghi_veri.txt
+launcher/assets/home.txt
+
+chiave-firma.pass
